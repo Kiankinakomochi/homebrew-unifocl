@@ -1,9 +1,9 @@
 class Unifocl < Formula
   desc "Terminal-first Unity development companion"
   homepage "https://github.com/Kiankinakomochi/unifocl"
-  version "3.19.1"
-  url "https://github.com/Kiankinakomochi/unifocl/releases/download/v3.19.1/unifocl-3.19.1-macos-arm64.tar.gz"
-  sha256 "4c6bb760f77fc8baddda7c2b4fb176728d23a042bbec5c0552adf658077bd657"
+  version "3.20.0"
+  url "https://github.com/Kiankinakomochi/unifocl/releases/download/v3.20.0/unifocl-3.20.0-macos-arm64.tar.gz"
+  sha256 "3744cde67bc8aa56f7e1ae6d2301728983a23c7d62436ce474f2d09a8d81dd51"
   license "Apache-2.0"
 
   def install
